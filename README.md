@@ -53,10 +53,14 @@ Aquí puedes ver cómo el agente responde a las preguntas del usuario basándose
 
 
 
-Ej. Pregunta sobre vacaciones)
+* Pregunta sobre vacaciones
+  <img width="1397" height="755" alt="{39DBAEF7-2468-47B4-8F6D-7481AD337C90}" src="https://github.com/user-attachments/assets/878f9195-2677-4fbb-a748-b36ab14298e5" />
 
 
-(Espacio para tu captura de pantalla 2 - Ej. Cuando el agente no sabe algo porque no está en el PDF)
+
+* Cuando el agente no sabe algo porque no está en el PDF
+  <img width="1394" height="747" alt="{EB7DBCC9-DE52-45C9-BAB2-67AF4679F2E3}" src="https://github.com/user-attachments/assets/528291f3-31f0-41d8-adfa-4d8a03bffab4" />
+
 
 
 

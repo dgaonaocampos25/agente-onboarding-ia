@@ -43,3 +43,6 @@ Sube un archivo PDF llamado manual_onboarding.pdf a la raíz de tu entorno de Co
 Ejecuta las celdas en orden. Cuando te lo pida, ingresa tu API Key.
 
 ¡Ve al final del cuaderno y comienza a chatear con el agente!
+
+[manual_onboarding.pdf](https://github.com/user-attachments/files/30096897/manual_onboarding.pdf)
+

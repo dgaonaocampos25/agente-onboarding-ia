@@ -38,11 +38,25 @@ Abre el archivo .ipynb en Google Colab.
 
 Obtén una API Key gratuita en Google AI Studio.
 
-Sube un archivo PDF llamado manual_onboarding.pdf a la raíz de tu entorno de Colab (o cambia el nombre en el código para que coincida con el tuyo).
+Sube un archivo PDF llamado [manual_onboarding.pdf](https://github.com/user-attachments/files/30096897/manual_onboarding.pdf) a la raíz de tu entorno de Colab (o cambia el nombre en el código para que coincida con el tuyo).
 
 Ejecuta las celdas en orden. Cuando te lo pida, ingresa tu API Key.
 
 ¡Ve al final del cuaderno y comienza a chatear con el agente!
 
-[manual_onboarding.pdf](https://github.com/user-attachments/files/30096897/manual_onboarding.pdf)
+📸 Demostración en Acción
+
+Aquí puedes ver cómo el agente responde a las preguntas del usuario basándose exclusivamente en el documento proporcionado:
+
+* Captura de la pantalla principal al ejecutar el agente:
+  <img width="1351" height="719" alt="{70658BFF-B5D6-4BA5-A24F-514E3CADD95D}" src="https://github.com/user-attachments/assets/83e5b155-4ef4-4cc5-8184-6b7de1cc9485" />
+
+
+
+Ej. Pregunta sobre vacaciones)
+
+
+(Espacio para tu captura de pantalla 2 - Ej. Cuando el agente no sabe algo porque no está en el PDF)
+
+
 
